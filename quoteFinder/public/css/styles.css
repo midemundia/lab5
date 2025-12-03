@@ -1,0 +1,33 @@
+/* Ensure page can scroll */
+html, body {
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Quotes container styling - removed max-height to allow full page scroll */
+.quotes-container {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+/* Styling for individual quotes */
+.quote-item {
+    margin-bottom: 20px;
+}
+
+/* Author information section */
+#authorInfo {
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    min-height: 50px;
+}
+
+#authorInfo img {
+    margin: 10px 0;
+}
